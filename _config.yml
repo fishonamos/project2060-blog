@@ -11,5 +11,5 @@ plugins:
   - jekyll-seo-tag
 defaults:
   - scope: { path: "", type: posts }
-    values: { layout: post }
+    values: { layout: post, author: Staff }
 exclude: [README.md]

@@ -11,7 +11,7 @@ title: Essays
     <ul class="post-list">
       {% for post in site.posts %}
       <li>
-        <p class="post-meta">{{ post.date | date: "%-d %B %Y" }}{% if post.author %} · {{ post.author }}{% endif %}</p>
+        <p class="post-meta">{{ post.date | date: "%-d %B %Y" }} · {{ post.author | default: "Staff" }}</p>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
         <p class="summary">{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
       </li>

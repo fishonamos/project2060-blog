@@ -11,7 +11,7 @@ The Project 2060 blog, published with GitHub Pages (Jekyll) at https://project20
    ---
    title: "Your title"
    description: "One-sentence summary shown on the index and in link previews."
-   author: Your Name
+   author: Your Name   # optional; leave out and it shows "Staff"
    ---
    ```
 

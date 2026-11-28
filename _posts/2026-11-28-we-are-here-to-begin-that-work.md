@@ -1,7 +1,7 @@
 ---
 title: "We are here to begin that work"
 description: "Why Project 2060 exists, and what it means to build for a horizon most of us may not reach."
-author: Project 2060
+author: Raji Abdul, Fishon Amos
 ---
 
 Nigeria does not suffer from a shortage of opinions. It suffers from a shortage of ideas that are seriously examined, institutions that are consistently defended, and people prepared to commit decades to building a better society.
@@ -31,15 +31,3 @@ We may not see all the changes we hope to create. Some of the people who join th
 That is the nature of institution building. It requires patience, discipline, and an understanding that meaningful change rarely belongs to one person or one generation.
 
 We are not in a hurry to become popular. We are in a hurry to begin.
-
-## Founding statement
-
-Nigeria deserves more than another political cycle. It deserves a generation willing to think beyond elections, beyond personalities, and beyond the immediate demands of the present.
-
-We believe freedom matters. Institutions matter. Ideas matter. The future matters.
-
-We believe a better Nigeria is possible, but it will not happen by accident. It must be thought about, debated, built, defended, and passed on.
-
-We are here to begin that work.
-
-*The future is not merely something we inherit. It is something we build.*
