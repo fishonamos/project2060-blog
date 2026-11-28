@@ -1,6 +1,6 @@
 # Project 2060 — Essays
 
-The Project 2060 blog, published with GitHub Pages (Jekyll) at https://fishonamos.github.io/project2060-blog/
+The Project 2060 blog, published with GitHub Pages (Jekyll) at https://project2060.vercel.app/blog/
 
 ## Publishing a new essay
 

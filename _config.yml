@@ -1,7 +1,8 @@
 title: Project 2060 — Essays
 description: Essays, ideas and research from Project 2060, an independent civic and intellectual movement. Our horizon is 2060. Our work begins now.
-url: https://fishonamos.github.io
-baseurl: /project2060-blog
+# Public address. When project2060.org is connected, change url and site_url to https://project2060.org
+url: https://project2060.vercel.app
+baseurl: /blog
 site_url: https://project2060.vercel.app
 permalink: /:year/:month/:title/
 markdown: kramdown

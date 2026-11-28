@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>/* The blog is served at {{ site.url }}{{ site.baseurl }}. Send anyone landing on the raw GitHub Pages address there. */
+if (location.hostname.endsWith("github.io")) { location.replace("{{ site.url }}{{ site.baseurl }}" + location.pathname.replace(/^\/project2060-blog/, "") + location.search + location.hash); }</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
 {% feed_meta %}
