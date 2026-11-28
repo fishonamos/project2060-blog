@@ -1,16 +1,15 @@
 ---
 layout: default
 ---
-<article class="post">
-  <header class="post-head">
-    <div class="container narrow">
-      <p class="eyebrow">{{ page.date | date: "%-d %B %Y" }}{% if page.author %} · {{ page.author }}{% endif %}</p>
-      <h1>{{ page.title }}</h1>
-      {% if page.description %}<p class="tagline">{{ page.description }}</p>{% endif %}
+<article class="container">
+  <div class="article">
+    <p class="label"><a href="{{ '/' | relative_url }}" style="color: inherit; text-decoration: none">Essays</a></p>
+    <h1 style="margin-top: 10px">{{ page.title }}</h1>
+    {% if page.description %}<p class="dek">{{ page.description }}</p>{% endif %}
+    <p class="post-meta">{% if page.author %}{{ page.author }} · {% endif %}{{ page.date | date: "%-d %B %Y" }}</p>
+    <div class="prose">
+      {{ content }}
     </div>
-  </header>
-  <div class="container narrow prose">
-    {{ content }}
     <p class="back"><a href="{{ '/' | relative_url }}">← All essays</a></p>
   </div>
 </article>

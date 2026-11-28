@@ -2,26 +2,20 @@
 layout: default
 title: Essays
 ---
-<section class="hero hero--small">
-  <div class="container hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow">Essays · Ideas · Research</p>
-      <h1>Thinking beyond the next election.</h1>
-      <p class="lede">Writing from Project 2060 on liberty, institutions, economic freedom and the Nigeria we want to leave for 2060.</p>
-    </div>
-    <div class="grid grid--hero" data-grid role="img" aria-label="One hundred dots, one for each year from 1960 to 2060, filling from the bottom as the years pass"></div>
-  </div>
-</section>
-<section class="section">
-  <div class="container narrow">
+<div class="container">
+  <header class="page-head">
+    <h1>Essays</h1>
+    <p>Writing on liberty, institutions, economic freedom and the Nigeria we want to leave for 2060.</p>
+  </header>
+  <section class="block" aria-label="All essays">
     <ul class="post-list">
       {% for post in site.posts %}
       <li>
-        <p class="eyebrow eyebrow--ember">{{ post.date | date: "%-d %B %Y" }}</p>
-        <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-        <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
+        <p class="post-meta">{{ post.date | date: "%-d %B %Y" }}{% if post.author %} · {{ post.author }}{% endif %}</p>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p class="summary">{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
       </li>
       {% endfor %}
     </ul>
-  </div>
-</section>
+  </section>
+</div>
