@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<meta name="theme-color" content="#0E1A2B">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav-wrap">
+  <nav class="nav container" aria-label="Main">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Project 2060 Essays home">
+      <span class="grid grid--nav" data-grid aria-hidden="true"></span>
+      <span class="wordmark">Project <b>2060</b> <span class="wordmark-sub">Essays</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+      <li><a class="btn btn--dawn" href="{{ site.site_url }}">Main site</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="wordmark wordmark--lg">Project <b>2060</b></div>
+      <p>An independent civic and intellectual movement.</p>
+    </div>
+    <div class="footer-meta">
+      <p><a href="{{ site.site_url }}">project2060.vercel.app</a></p>
+      <p class="tagline">Building beyond our lifetime.</p>
+    </div>
+  </div>
+</footer>
+<script src="{{ '/assets/grid.js' | relative_url }}" defer></script>
+</body>
+</html>
